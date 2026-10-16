@@ -2,8 +2,6 @@
 
 Una esfera de **9.000 partículas** con shaders propios (vértice y fragmento escritos a mano) que respira, gira despacio y reacciona al cursor y al scroll.
 
-![Tormenta preview](https://raw.githubusercontent.com/melware-labs/tormenta/main/preview.png)
-
 ##  Qué hace
 
 - Distribución uniforme de puntos sobre una esfera usando el **método de Marsaglia**
@@ -41,4 +39,4 @@ Este experimento forma parte de mi portfolio. Puedes verlo funcionando en:
 
 **Melany Martínez** — [@melware-labs](https://github.com/melware-labs)
 
-Parte de [Melware Labs](https://github.com/melware-labs) 🔬
+Parte de [Melware Labs](https://github.com/melware-labs)
